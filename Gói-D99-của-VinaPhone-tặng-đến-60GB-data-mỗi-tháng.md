@@ -1,8 +1,8 @@
-[https://dichvudidong.vn/dang-ky-goi-d99-vinaphone.html](Gói D99 VinaPhone) có cước phí đăng ký chỉ 99.000đ/tháng. Sau khi đăng ký, mỗi ngày khách hàng sẽ nhận 2GB data tốc độ cao để lướt web. Hiện gói cước D99 chỉ áp dụng cho các thuê bao thuộc danh sách khuyến mãi. Cùng cập nhật thông tin dưới đây để nắm rõ hơn.
+[Gói D99 VinaPhone](https://dichvudidong.vn/dang-ky-goi-d99-vinaphone.html) có cước phí đăng ký chỉ 99.000đ/tháng. Sau khi đăng ký, mỗi ngày khách hàng sẽ nhận 2GB data tốc độ cao để lướt web. Hiện gói cước D99 chỉ áp dụng cho các thuê bao thuộc danh sách khuyến mãi. Cùng cập nhật thông tin dưới đây để nắm rõ hơn.
 ![dang ky goi D99 VinaPhone](https://dichvudidong.vn/wp-content/uploads/2019/01/dang-ky-goi-d99-vinaphone.jpg)
 ## Cách đăng ký gói D99 VinaPhone
 * Tên gói: D99
-* Cách đăng ký: soạn MO D99 gửi 1544
+* Cách đăng ký: soạn **MO D99** gửi **1544**
 * Ưu đãi: mỗi ngày 2GB data trong 30 ngày liên tiếp.
 * Cước phí: 99.000đ
 * Thời gian sử dụng: 30 ngày.
